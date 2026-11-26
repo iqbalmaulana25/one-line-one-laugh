@@ -4,7 +4,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const line =
-  "I told my smart fridge I'm on a diet, so now it hides the ice cream behind the vegetables and judges me in Celsius.";
+  "I told my smart fridge I'm on a diet, so now it locks the ice cream behind the vegetables and snitches to my fitness app.";
 
 // Gate guard: the sealed scorer only accepts a single line of
 // 1..140 characters (counted with the trailing newline written here).
